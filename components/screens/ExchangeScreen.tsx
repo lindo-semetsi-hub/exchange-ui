@@ -13,8 +13,9 @@ export default Header;
 
 const styles = StyleSheet.create({
   container: {
-    paddingVertical: 10,
-    alignItems: "center",
+    flex: 1,
+    padding: 20,
+    backgroundColor: "#0F172A", // dark background
   },
   title: {
     fontSize: 20,
