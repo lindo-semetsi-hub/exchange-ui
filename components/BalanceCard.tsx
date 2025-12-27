@@ -1,6 +1,11 @@
 import { StyleSheet, Text, View } from "react-native";
 
-export default function BalanceCard({ currency, amount }) {
+type BalanceCardProps = {
+  currency: string;
+  amount: string;
+};
+
+export default function BalanceCard({ currency, amount }: BalanceCardProps) {
   return (
     <View style={styles.card}>
       <Text style={styles.currency}>{currency}</Text>
@@ -17,11 +22,9 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   currency: {
-    color: "#A1A1AA",
     fontSize: 14,
   },
   amount: {
-    color: "#fff",
     fontSize: 24,
     fontWeight: "600",
     marginTop: 8,
