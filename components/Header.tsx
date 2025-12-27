@@ -1,12 +1,15 @@
-import { View, Text, StyleSheet } from "react-native";
+import React from "react";
+import { StyleSheet, Text, View } from "react-native";
 
-export default function Header() {
+const Header: React.FC = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Exchange</Text>
     </View>
   );
-}
+};
+
+export default Header;
 
 const styles = StyleSheet.create({
   container: {
@@ -14,7 +17,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   title: {
-    color: "#fff",
     fontSize: 20,
     fontWeight: "600",
   },

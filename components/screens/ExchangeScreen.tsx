@@ -1,20 +1,23 @@
-import { StyleSheet, View } from "react-native";
-import BalanceCard from "../components/BalanceCard";
-import Header from "../components/Header";
+import React from "react";
+import { StyleSheet, Text, View } from "react-native";
 
-export default function ExchangeScreen() {
+const Header: React.FC = () => {
   return (
     <View style={styles.container}>
-      <Header />
-      <BalanceCard currency="ETH" amount="0.02034" />
-      <BalanceCard currency="USD" amount="$38.10" />
+      <Text style={styles.title}>Exchange</Text>
     </View>
   );
-}
+};
+
+export default Header;
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    padding: 20,
+    paddingVertical: 10,
+    alignItems: "center",
+  },
+  title: {
+    fontSize: 20,
+    fontWeight: "600",
   },
 });
