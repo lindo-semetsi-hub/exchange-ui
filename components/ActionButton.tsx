@@ -21,7 +21,7 @@ const styles = StyleSheet.create({
     marginTop: 12,
     paddingVertical: 14,
     borderRadius: 10,
-    backgroundColor: "#1E40AF",
+    backgroundColor: "#1c1c1dff",
     alignItems: "center",
   },
   label: {
