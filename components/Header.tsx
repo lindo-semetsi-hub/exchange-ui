@@ -1,7 +1,7 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
 
-const Header: React.FC = () => {
+const Header = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Exchange</Text>
@@ -19,6 +19,6 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20,
     fontWeight: "600",
-    color: "FFFFFF"
+    color: "#FFFFFF",
   },
 });
