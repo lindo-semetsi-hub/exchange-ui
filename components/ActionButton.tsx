@@ -1,37 +1,32 @@
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, TouchableOpacity } from "react-native";
 
-type BalanceCardProps = {
-  currency: string;
-  amount: string;
+export type ActionButtonProps = {
+  label: string;
+  onPress: () => void;
 };
 
-const BalanceCard: React.FC<BalanceCardProps> = ({ currency, amount }) => {
+const ActionButton = ({ label, onPress }: ActionButtonProps) => {
   return (
-    <View style={styles.card}>
-      <Text style={styles.currency}>{currency}</Text>
-      <Text style={styles.amount}>{amount}</Text>
-    </View>
+    <TouchableOpacity style={styles.button} onPress={onPress}>
+      <Text style={styles.label}>{label}</Text>
+    </TouchableOpacity>
   );
 };
 
-export default BalanceCard;
+export default ActionButton;
 
 const styles = StyleSheet.create({
-  card: {
-    backgroundColor: "#1E293B",
-    borderRadius: 16,
-    padding: 20,
-    marginBottom: 16,
+  button: {
+    marginTop: 12,
+    paddingVertical: 14,
+    borderRadius: 10,
+    backgroundColor: "#1E40AF",
+    alignItems: "center",
   },
-  currency: {
-    fontSize: 14,
-    color: "#CBD5E1",
-  },
-  amount: {
-    fontSize: 24,
-    fontWeight: "600",
-    marginTop: 8,
+  label: {
     color: "#FFFFFF",
+    fontSize: 16,
+    fontWeight: "500",
   },
 });
