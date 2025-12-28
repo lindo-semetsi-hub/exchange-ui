@@ -12,7 +12,7 @@ const ExchangeScreen = () => {
       <BalanceCard currency="ETH" amount="12" />
       <BalanceCard currency="USD" amount="$38.10" />
 
-      <ActionButton label="Send" onPress={() => {}} />
+      <ActionButton label="BUY ETH" onPress={() => {}} />
     </View>
   );
 };
