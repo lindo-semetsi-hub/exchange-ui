@@ -11,7 +11,7 @@ const Header = () => {
       <Text style={styles.title}>Exchange</Text>
 
       <TouchableOpacity>
-        <Text style={styles.icon}>⚙</Text>
+        <Text style={styles.icon}>🔔</Text>
       </TouchableOpacity>
     </View>
   );
