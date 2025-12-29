@@ -1,10 +1,18 @@
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 const Header = () => {
   return (
     <View style={styles.container}>
+      <TouchableOpacity>
+        <Text style={styles.icon}>‹</Text>
+      </TouchableOpacity>
+
       <Text style={styles.title}>Exchange</Text>
+
+      <TouchableOpacity>
+        <Text style={styles.icon}>⚙</Text>
+      </TouchableOpacity>
     </View>
   );
 };
@@ -13,12 +21,18 @@ export default Header;
 
 const styles = StyleSheet.create({
   container: {
-    paddingVertical: 10,
+    flexDirection: "row",
+    justifyContent: "space-between",
     alignItems: "center",
+    paddingBottom: 20,
   },
   title: {
-    fontSize: 20,
-    fontWeight: "600",
     color: "#FFFFFF",
+    fontSize: 18,
+    fontWeight: "600",
+  },
+  icon: {
+    color: "#94A3B8",
+    fontSize: 20,
   },
 });
